@@ -118,6 +118,5 @@ class TradingWidgetProvider : AppWidgetProvider() {
 
         views.setImageViewResource(R.id.widgetBg, R.drawable.widget_bg_dynamic)
         views.setInt(R.id.widgetBg, "setColorFilter", color)
-        views.setInt(R.id.widgetBg, "setPorterDuffMode", PorterDuff.Mode.SRC_ATOP.ordinal)
     }
 }
