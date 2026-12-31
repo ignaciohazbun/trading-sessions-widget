@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="20dp">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Estilo del fondo"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:paddingBottom="12dp" />
+
+    <Button android:id="@+id/btnDark" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Negro sólido" />
+    <Button android:id="@+id/btnGlass" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Glass translúcido (60%)" />
+    <Button android:id="@+id/btnSoft" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Gris grafito (80%)" />
+    <Button android:id="@+id/btnClear" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Transparente" />
+</LinearLayout>
