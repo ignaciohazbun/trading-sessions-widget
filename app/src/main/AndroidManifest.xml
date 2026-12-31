@@ -5,7 +5,15 @@
         android:allowBackup="true"
         android:label="TradingSessionsWidget"
         android:supportsRtl="true"
-        android:theme="@android:style/Theme.DeviceDefault.NoActionBar">
+        android:theme="@android:style/Theme.DeviceDefault.NoActionBar"
+        <activity
+    android:name=".WidgetConfigActivity"
+    android:exported="true"
+    android:theme="@android:style/Theme.DeviceDefault.Dialog">
+    <intent-filter>
+        <action android:name="android.appwidget.action.APPWIDGET_CONFIGURE" />
+    </intent-filter>
+</activity>
 
         <receiver
             android:name=".TradingWidgetProvider"
